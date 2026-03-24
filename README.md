@@ -21,5 +21,4 @@ Traditional street lights are inefficient and costly. [cite_start]This project p
 * [cite_start]**IDE:** Arduino IDE [cite: 246]
 * [cite_start]**Libraries:** LiquidCrystal_I2C.h, Wire.h, SoftwareSerial.h [cite: 228, 229, 230]
 
-### 👨‍💻 Team Members
-* [cite_start]Abhishek Gour, Ashish Sharma, Ansh Singhai, Lokendra Baghel. [cite: 15, 16, 17, 18]
+
